@@ -1,0 +1,49 @@
+{
+  "sections": [
+    {
+      "section": "1st section",
+      "image": "images/left.png",
+      "alt": "Boiling"
+    },
+    {
+      "section": "2nd section",
+      "images": [
+        {
+          "src": "images/right-top.png",
+          "alt": "chef hand"
+        },
+        {
+          "src": "images/right-bottom.png",
+          "alt": "cracked eggs"
+        }
+      ]
+    },
+    {
+      "section": "3rd section",
+      "contents": [
+        "WHAT DOES COOKING MEAN?",
+        "Is it simply applying heat to a food product? A way of making certain food safe to eat? Or a way to create flavour and make food more appealing? This is just part of what Hervé This, the father of molecular gastronomy, has dedicated his life to finding out. We spoke to him to find out what his experiments have told him. And in the process even discovered the secret to cooking the perfect egg...",
+        "THE PERFECT EGG",
+        "Keep water between 67 and 68°C for a flavourful, tender yolk"
+      ]
+    }
+  ],
+  "boxesTitle": "Taste the Colours",
+  "boxes": [
+    {
+      "image": "images/card-1.png",
+      "title": "red",
+      "description": "Red foods remind us of berries and soft fruits, so we anticipate a sweet taste"
+    },
+    {
+      "image": "images/card-2.png",
+      "title": "green",
+      "description": "Fresh, zingy green colours are reminiscent of unripe fruit, promising sour or acid flavours."
+    },
+    {
+      "image": "images/card-3.png",
+      "title": "white",
+      "description": "White foods evoke memories of salt and salty flavours, driving the expectation of a savoury treat."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEST - Calvin Baltazar</title>
+    <meta name="description" content="Discover simple and delicious recipes, cooking tips, and kitchen hacks to make every meal a delight!">
+    <meta name="keywords" content="cooking, recipes, easy recipes, healthy meals, cooking tips">
+    <meta name="author" content="Calvin Baltazar">
+    <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+
+    <main class="main">
+        <!-- gallery block starts here -->
+        <div class="spacer">
+            <section id="gallery-block">
+                <div class="container">
+
+                    <!-- section 1 with 1 image -->
+                    <div class="box">
+                        <div class="">
+                            <img id="img-1">
+                        </div>
+                    </div>
+                    <!-- section 1 -->
+
+                    <!-- section 2 with 2 image stacking -->
+                    <div class="box">
+                        <div>
+                            <div id="stacked-images"></div>
+                        </div>
+                    </div>
+                    <!-- section 2 -->
+
+                    <!-- section 3 content -->
+                    <div class="box">
+                        <div class="padd30">
+                            <div id="text-contents"></div>
+                        </div>
+                    </div>
+                    <!-- section 3 -->
+
+                </div>
+            </section>
+        </div>
+        <!-- gallery block ends here -->
+
+        <!-- cards block starts here -->
+        <div class="spacer">
+
+            <!-- 3 column section starts here -->
+            <section id="card-block">
+                <h2 id="boxes-title"></h2>
+                <div id="boxes-container" class="container-column">
+                </div>
+            </section>
+            <!-- 3 column section ends here -->
+
+        </div>
+        <!-- cards block ends here -->
+    </main>
+
+    <!-- modal component that we call everytime the images clicked -->
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+        <span id="closeModalBtn" class="close">&times;</span>
+        <img class="modal-content" id="modalImage" />
+    </div>
+
+
+    <script src="dist/main.js" defer></script>
+</body>
+</html>

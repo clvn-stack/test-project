@@ -1,0 +1,16 @@
+{
+  "name": "orchard",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "build": "esbuild scripts/main.js --bundle --minify --outfile=dist/main.js",
+  "watch": "esbuild scripts/main.js --bundle --outfile=dist/main.js --watch"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "esbuild": "^0.25.9"
+  }
+}
